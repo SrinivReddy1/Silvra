@@ -1,0 +1,5 @@
+export {default as Dashboard} from './Dashboard'
+export {default as Jewellery} from './Jewellery'
+export {default as Save} from './Save'
+export {default as Transactions} from './Transactions'
+export {default as Pay} from './Pay'

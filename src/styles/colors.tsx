@@ -1,0 +1,8 @@
+export const COLORS = {
+  BLACK: '#000000',
+  WHITE: '#FFFFFF',
+  SECONDARY: '#121D28',
+  PRIMARY_YELLOW: '#FFCC00',
+  LIGHT_GRAY: '#A5A5A5',
+  DARK_GRAY: '#323232',
+};
